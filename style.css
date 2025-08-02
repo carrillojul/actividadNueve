@@ -1,0 +1,204 @@
+*{
+    padding:0;
+    margin: 0;
+}
+
+body{
+    font-family: "Bebas Neue", sans-serif;
+    overflow: hidden;
+}
+.contenido{
+    width: 110vw;
+    height: 100vh;
+    background-color: rgb(14, 14, 14);
+
+}
+
+.cabecera{
+    width: 1026px;
+    height: 100px;
+}
+
+.logo{
+    position: relative;
+    left: 10px;
+}
+
+.menucont{
+    
+    width: 900px;
+    height: 50px;
+    float:right;
+    position: relative;
+    bottom:40px;
+    left: 10px;
+}
+
+a{
+    text-decoration:underline;
+    z-index: 10;
+    color: white;
+}
+
+.x1{
+    text-decoration:underline;
+    z-index: 10;
+    color: black;
+}
+
+.item{
+    float: left;
+    margin-left: 150px;
+    list-style:none;
+    font-size: 20px;
+    
+}
+
+.item1{
+    list-style: none;
+    position: absolute;
+    left:900px;
+    font-size: 20px;
+    width: 65px;
+    height: 25px;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    z-index: 100;
+    text-align: center;
+    border-radius: 2px;
+        
+}
+
+.conIm{
+    float: right;
+    position: relative;
+    left: 1120px;
+    bottom: 45px;
+}
+
+.circulo{
+    width: 280px;
+    height: 280px;
+    border-radius: 100%;
+    background-color: rgb(185, 101, 247);
+    z-index: 100;
+    position: absolute;
+    left: 500px;
+    top: 285px;
+}
+
+.img{
+    position: absolute;
+    bottom:-100px;
+    left: -20px;
+}
+
+.edition{
+    width: 150px;
+    height: 80px;
+    float: right;
+    position:relative;
+    left: 350px;
+    top: 50px;
+    border-left: 1px solid white;
+    border-bottom: 1px solid white;
+    border-top: 1px solid white;
+}
+
+.tit{
+    color: white;
+    position: relative;
+    left: 30px;
+    top: 10px;
+}
+
+.rot{
+    color: white;
+    transform: rotate(270deg);
+    position: absolute;
+    top: 300px;
+    left:-10px;
+    
+}
+
+.cuadro{
+    width: 10px;
+    height: 10px;
+    background-color: white;
+    position: relative;
+    left: 200px;
+    top: 250px;
+}
+
+.pro{
+    color: white;
+    position: relative;
+    left: 215px;
+    top: 236px;
+    width: 80px;
+    height: 20px;
+}
+
+.start{
+    float: right;
+    color: white;
+    position: relative;
+    left: 320px;
+    top: 110px;
+    width: 250px; 
+    height: 150px;
+}
+
+.sub{
+    float: right;
+    color: white;
+    position: relative;
+    right: -570px;
+    top: 180px;
+    width: 250px; 
+    height: 150px;
+    font-size: 12px;
+}
+
+.co{
+    float: right;
+    position: relative;
+    right: -780px;
+    top: 280px;
+    margin-left:30px;
+}
+
+.btn{
+    float: left;
+    margin-right: 30px;
+    width: 100px;
+    height: 31px;
+    background-color:rgb(185, 101, 247);
+    text-align:unset;
+    border-radius: 2px;
+    text-align: center;
+     
+}
+
+.btn:hover{
+    opacity: 0.8;
+    background-color: rgb(255, 255, 255);
+}
+
+.btn2{
+    float: left;
+    color: white;
+}
+
+.img1{
+    position: relative;
+    top:450px;
+    left: 280px;
+
+}
+
+.img2{
+    position: relative;
+    top:405px;
+    left: 950px;
+}
